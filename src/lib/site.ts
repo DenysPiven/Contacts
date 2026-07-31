@@ -1,6 +1,6 @@
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-export const siteUrl = "https://denyspiven.github.io/DenysPivenContacts";
+export const siteUrl = "https://denyspiven.github.io/Contacts";
 
 export const name = "Denys Piven";
 

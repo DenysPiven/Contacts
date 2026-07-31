@@ -1,6 +1,6 @@
 # Denys Piven
 
-Personal website — [denyspiven.github.io/DenysPivenContacts](https://denyspiven.github.io/DenysPivenContacts)
+Personal website — [denyspiven.github.io/Contacts](https://denyspiven.github.io/Contacts)
 
 ## Development
 
